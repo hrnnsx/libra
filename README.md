@@ -409,7 +409,6 @@ swag init -g cmd/api/main.go
 ```
 
 ## License
-
 MIT License
 
 Copyright (c) 2026 Haerunnas
