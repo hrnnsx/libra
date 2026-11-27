@@ -1,0 +1,17 @@
+.git
+.gitignore
+
+.env
+.env.*
+!.env.example
+
+.air.toml
+tmp/
+bin/
+
+*.log
+coverage.out
+*.test
+
+README.md
+LICENSE
