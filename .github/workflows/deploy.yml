@@ -47,7 +47,7 @@ jobs:
           script: |
             set -e
 
-            cd /root/projects/backend-api/libra
+            cd /opt/libra
 
             git pull --ff-only origin main
 
