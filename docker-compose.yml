@@ -1,7 +1,10 @@
+
 services:
   libra:
-    image: DOCKERHUB_USERNAME/libra:latest
     container_name: libra
+    build:
+      context: .
+      dockerfile: Dockerfile
     restart: unless-stopped
     env_file:
       - .env
